@@ -1,6 +1,6 @@
 # Diferença entre LIFO e FIFO 
 
-## LIFO: *último que entra, primeiro que sai. 
+## LIFO: último que entra, primeiro que sai. 
 
 pode inserir objeto quando a gente quiser, mas	
 somente o objeto inserido por último que pode ser removido
